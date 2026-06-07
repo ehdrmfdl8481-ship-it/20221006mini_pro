@@ -1,21 +1,17 @@
-/* 1. 기본 초기화 및 테마 설정 */
 * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
 .App { min-height: 100vh; transition: background-color 0.3s, color 0.3s; padding-bottom: 50px; }
 .App.light { background-color: #f5f7fa; color: #333; }
 .App.dark { background-color: #1a1a2e; color: #e6e6e6; }
 
-/* 2. 헤더 스타일 */
 .header { display: flex; justify-content: space-between; align-items: center; padding: 20px; border-bottom: 1px solid #ddd; }
 .header-controls { display: flex; gap: 15px; align-items: center; }
 
-/* 3. 컨트롤 패널 */
 .control-panel { display: flex; gap: 10px; margin-bottom: 20px; align-items: center; }
 .search-input { padding: 8px; border: 1px solid #ddd; border-radius: 4px; flex: 1; }
 .sort-select { padding: 8px; border: 1px solid #ddd; border-radius: 4px; }
 .tabs button { padding: 8px 15px; border: 1px solid #ddd; background: white; cursor: pointer; }
 .tabs button.active { background: #333; color: white; }
 
-/* 4. 코인 리스트 (그리드 레이아웃 - 중요!) */
 .list-header { display: grid; grid-template-columns: 2.5fr 1fr 1fr 1.5fr 0.5fr; padding: 15px; font-weight: bold; background: #eee; border-radius: 8px 8px 0 0; }
 .crypto-item { display: grid; grid-template-columns: 2.5fr 1fr 1fr 1.5fr 0.5fr; padding: 15px; border-bottom: 1px solid #eee; align-items: center; cursor: pointer; }
 .crypto-item:hover { background-color: rgba(0,0,0,0.05); }
@@ -26,7 +22,6 @@
 .coin-change.positive { color: #27ae60; }
 .coin-change.negative { color: #e74c3c; }
 
-/* 5. 모달 및 차트 */
 .modal-overlay { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background-color: rgba(0, 0, 0, 0.7); display: flex; justify-content: center; align-items: center; z-index: 1000; }
 .modal-content { background: white; padding: 20px; border-radius: 10px; width: 90%; max-width: 600px; position: relative; }
 .App.dark .modal-content { background: #1a1a2e; color: white; }
