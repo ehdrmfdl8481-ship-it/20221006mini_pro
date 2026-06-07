@@ -1,0 +1,142 @@
+/* 기본 레이아웃 및 폰트 */
+.app-container {
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.main-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* 라이트 / 다크 모드 변수 */
+.app-container.light {
+  background-color: #f5f7fa;
+  color: #333;
+}
+.app-container.dark {
+  background-color: #1a1a2e;
+  color: #e6e6e6;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: inherit;
+  border-bottom: 1px solid #ccc;
+}
+.app-container.dark .header {
+  border-bottom: 1px solid #333;
+}
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.status { font-size: 0.9rem; font-weight: bold; }
+.status.loading { color: #f39c12; }
+.status.done { color: #27ae60; }
+.dark-mode-btn {
+  padding: 8px 12px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+}
+
+/* Control Panel */
+.control-panel {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin: 20px 0;
+  gap: 15px;
+}
+.search-input, .sort-select {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+.search-input { flex: 1; min-width: 200px; }
+.app-container.dark .search-input, .app-container.dark .sort-select {
+  background-color: #16213e;
+  color: #fff;
+  border: 1px solid #444;
+}
+
+.tabs button {
+  padding: 10px 20px;
+  margin-left: 10px;
+  border: none;
+  cursor: pointer;
+  background-color: #e0e0e0;
+  border-radius: 5px;
+}
+.app-container.dark .tabs button { background-color: #333; color: #fff;}
+.tabs button.active {
+  background-color: #007bff;
+  color: white;
+}
+
+/* Crypto List & Item */
+.crypto-list {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+.app-container.dark .crypto-list {
+  background-color: #16213e;
+}
+.list-header {
+  display: grid;
+  grid-template-columns: 2.5fr 1fr 1fr 1.5fr 0.5fr;
+  padding: 15px;
+  background-color: #f1f1f1;
+  font-weight: bold;
+  text-align: right;
+}
+.app-container.dark .list-header { background-color: #0f3460; }
+.list-header div:first-child { text-align: left; }
+
+.crypto-item {
+  display: grid;
+  grid-template-columns: 2.5fr 1fr 1fr 1.5fr 0.5fr;
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  align-items: center;
+  text-align: right;
+}
+.app-container.dark .crypto-item { border-bottom: 1px solid #333; }
+
+.coin-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+}
+.coin-rank { color: #888; width: 20px;}
+.coin-icon { width: 30px; height: 30px; }
+.coin-name { display: flex; flex-direction: column; }
+.coin-symbol { font-size: 0.8rem; color: #888; }
+
+.coin-change.positive { color: #27ae60; }
+.coin-change.negative { color: #e74c3c; }
+
+.fav-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #ccc;
+}
+.fav-btn.active { color: #f1c40f; }
+.no-data { text-align: center; padding: 40px; font-size: 1.2rem; }
